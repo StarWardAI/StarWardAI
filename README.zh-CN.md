@@ -1,98 +1,55 @@
-<div align="center">
+# 星之遥望 · StarWard
 
-<img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/generated/starward-hero.png" width="100%" alt="StarWard — AI agent infrastructure and applications. FluxOS, FluxAgent, Eonarc." />
+专注于面向真实软件工程与安全评估场景的开源 AI Agent 执行基础设施与原生终端编码智能体。
 
-<h3><img src="https://avatars.githubusercontent.com/u/254053879?v=4" width="28" height="28" alt="StarWard logo" /> &nbsp;星之遥望 · StarWard</h3>
+[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI) · [FluxOs](https://github.com/StarWardAI/FluxOs) · [架构文档](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md) · [English](https://github.com/StarWardAI/StarWardAI/blob/main/README.md)
 
-围绕真实任务执行与长期协作，构建 AI Agent 基础设施与应用产品。
+---
 
-<p>
-  <a href="https://github.com/StarWardAI/FluxOs/actions/workflows/ci.yml"><img src="https://github.com/StarWardAI/FluxOs/actions/workflows/ci.yml/badge.svg" alt="FluxOS core CI" /></a>
-  <a href="https://github.com/StarWardAI/FluxOs/blob/main/LICENSE"><img src="https://img.shields.io/badge/FluxOS-MIT-32B9D6?style=flat-square&amp;labelColor=162032" alt="FluxOS license: MIT" /></a>
-  <a href="https://github.com/StarWardAI/FluxOs"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /></a>
-  <a href="https://github.com/StarWardAI/FluxOs#quick-start"><img src="https://img.shields.io/badge/Node.js-22.12%2B-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white&amp;labelColor=162032" alt="Node.js 22.12 or later" /></a>
-</p>
+## 一键安装 FluxAgent TUI
 
-<p><a href="https://github.com/StarWardAI/FluxOs">⚡ 探索 FluxOS</a> &nbsp;·&nbsp; <a href="https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md">📖 架构文档</a> &nbsp;·&nbsp; <a href="https://github.com/StarWardAI/FluxOs/blob/main/CONTRIBUTING.md">🤝 参与贡献</a> &nbsp;·&nbsp; <a href="https://github.com/StarWardAI/StarWardAI/blob/main/README.md">English</a></p>
+需本机已安装 **Node.js >= 22.12** 与 `npm`：
 
-</div>
+```bash
+curl -fsSL https://raw.githubusercontent.com/StarWardAI/FluxAgent-TUI/main/install.sh | bash
+```
 
-<br />
+Windows（PowerShell）：
 
-## 📦 我们在构建什么
+```powershell
+irm https://raw.githubusercontent.com/StarWardAI/FluxAgent-TUI/main/install.ps1 | iex
+```
 
-以开源基础设施连接面向工作、个人生活的应用。
+安装完成后，在任意工程目录执行 `fluxagent` 即可启动交互式终端界面，或通过 `fluxagent -p "..."` 运行无头 CI / 管道自动化模式。
 
-<table>
-<tr>
-<td width="76" align="center"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/generated/fluxos.png" width="64" height="64" alt="FluxOS" /></td>
-<td><h3>FluxOS &nbsp; <img src="https://img.shields.io/badge/Open_source-MIT-32B9D6?style=flat-square&amp;labelColor=162032" alt="Open source, MIT" /></h3>
-<p>开源 Agent 运行内核与核心基础设施，为执行、模型接入、工具、会话和扩展提供可复用的底层能力。</p>
-<a href="https://github.com/StarWardAI/FluxOs">源代码</a> &nbsp;·&nbsp; <a href="https://github.com/StarWardAI/FluxOs#quick-start">快速开始</a> &nbsp;·&nbsp; <a href="https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md">架构文档</a>
-</td>
-</tr>
-<tr>
-<td width="76" align="center"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/generated/fluxagent.png" width="64" height="64" alt="FluxAgent" /></td>
-<td><h3>FluxAgent &nbsp; <img src="https://img.shields.io/badge/In_development-6089F5?style=flat-square&amp;labelColor=162032" alt="In development" /></h3>
-<p>基于 FluxOS 构建的桌面 AI Agent，面向真实工作与多步骤任务。工作台、原生适配器和产品服务与开源内核分开开发。</p>
-<sub>桌面产品 · 源码私有</sub>
-</td>
-</tr>
-<tr>
-<td width="76" align="center"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/generated/eonarc.png" width="64" height="64" alt="Eonarc" /></td>
-<td><h3>Eonarc &nbsp; <img src="https://img.shields.io/badge/Early_development-A58BEA?style=flat-square&amp;labelColor=162032" alt="Early development" /></h3>
-<p>正在开发的个人 AI Agent，聚焦长期个人上下文、记忆与持续协作。</p>
-<sub>个人 AI · 早期开发阶段</sub>
-</td>
-</tr>
-</table>
+---
 
-## 🛡️ 围绕真实执行构建
+## 开源项目
 
-FluxOS 关注 Agent 执行过程的可控、可追溯与可恢复。
+| 项目 | 许可证 | 说明 |
+| :--- | :--- | :--- |
+| **[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI)** | Apache-2.0 | 基于 FluxOs 内核构建的原生 TypeScript 终端编码与安全智能体。采用零 React/Ink 依赖的自研帧差分视口渲染引擎（冷启动 `< 50ms`），支持多语言 LSP 语义导航、OS 级内核沙盒、Git Worktree 并发子智能体编排、`RED CHAT` 隔离安全评估模式，以及完整的 JSON / NDJSON 无头流式协议。 |
+| **[FluxOs](https://github.com/StarWardAI/FluxOs)** | MIT | 由 10 个独立构建包组成的开源 Agent 执行内核，提供确定性工具契约、OS 沙盒隔离（macOS Seatbelt / Linux `bwrap`）、混合推理与前缀缓存连续性管理、追加式会话事件日志、生命周期 Hooks、MCP/Skills 扩展体系与隔离安全内核。 |
 
-| | 基础能力 | 含义 |
-| :---: | --- | --- |
-| 🛡️ | **可控的工具调用** | 通过工具契约、访问检查与审批策略约束动作如何执行。 |
-| 🧾 | **可追溯的执行事实** | 分别记录工具返回、进程退出与任务验收。 |
-| 🕘 | **可恢复的任务状态** | 通过持久化事件、执行回执与检查点保留任务历史。 |
-| 🧩 | **可扩展的集成能力** | 通过 MCP、Skills、插件与连接器接入更多工作环境。 |
+---
 
-## ⚙️ 工程基础
+## 核心工程原则
 
-<p>
-<a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/tech/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript" /></a> &nbsp;&nbsp; <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/tech/nodedotjs.svg" width="36" height="36" alt="Node.js" title="Node.js" /></a> &nbsp;&nbsp; <a href="https://www.electronjs.org/"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/tech/electron.svg" width="36" height="36" alt="Electron" title="Electron" /></a> &nbsp;&nbsp; <a href="https://www.npmjs.com/"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/tech/npm.svg" width="36" height="36" alt="npm workspaces" title="npm workspaces" /></a> &nbsp;&nbsp; <a href="https://github.com/StarWardAI/FluxOs/actions"><img src="https://raw.githubusercontent.com/StarWardAI/StarWardAI/main/assets/tech/githubactions.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions" /></a>
-</p>
+- **可控的工具与命令执行** — 基于能力剖面（`read-only` / `workspace-write` / `danger-full-access`）、Shell AST 静态安全分析与 OS 内核级沙盒严格约束每一次文件写入与子进程调用。
+- **可核验的执行事实** — 独立记录工具返回、进程退出码、LSP 诊断与验证回执，将客观执行事实与模型表述严格解耦。
+- **可恢复的任务状态** — 通过追加式事件日志、对话与代码双轨影子检查点（`/rewind`）及确定性上下文压缩保障长周期复杂任务的稳定性。
+- **开放的集成扩展** — 原生支持 MCP 服务、Skills 技能包、16 类生命周期 Hooks、Worktree 隔离并发子代理与无头自动化集成。
 
-**TypeScript · Node.js · Electron · npm workspaces · GitHub Actions**
+---
 
-FluxOS 内核包含 **10 个独立构建的包**，在 **Linux、macOS 和 Windows** 上持续集成。Electron 属于桌面产品；浏览器、电脑与终端适配器由应用提供。
+## FluxOs 内核架构（10 个核心包）
 
-<details>
-<summary>📦 查看 10 个核心包</summary>
+| 层次 | 核心包 |
+| :--- | :--- |
+| 共享契约与平台底座 | `@fluxos/contracts` · `@fluxos/platform` |
+| 模型、工具与外部集成 | `@fluxos/models` · `@fluxos/tools` · `@fluxos/extensions` |
+| 智能体执行与安全内核 | `@fluxos/agent-runtime` · `@fluxos/geek` |
+| 会话持久化与配置管理 | `@fluxos/conversations` · `@fluxos/profiles` |
+| 跨宿主呈现协议 | `@fluxos/presentation` |
 
-| 层次 | 包 |
-| --- | --- |
-| 共享基础 | `contracts` · `platform` |
-| 模型、工具与集成 | `models` · `tools` · `extensions` |
-| Agent 执行 | `agent-runtime` |
-| 状态与生命周期 | `conversations` · `profiles` · `automations` |
-| 呈现 | `presentation` |
-
-包职责与依赖关系详见 [FluxOS 架构文档](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md)。
-
-</details>
-
-## 🤝 从开源项目开始
-
-- **[⚡ 源码与快速开始](https://github.com/StarWardAI/FluxOs#quick-start)** — 了解 FluxOS，并在本地构建核心。
-- **[📖 架构文档](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md)** — 了解核心包及其职责边界。
-- **[💬 Issues](https://github.com/StarWardAI/FluxOs/issues)** — 报告可复现的问题，或讨论集成方案。
-- **[🤝 贡献指南](https://github.com/StarWardAI/FluxOs/blob/main/CONTRIBUTING.md)** — 查看当前贡献范围与参与方式。
-
-<div align="center">
-<br />
-<img src="https://avatars.githubusercontent.com/u/254053879?v=4" width="44" height="44" alt="StarWard logo" />
-<br />
-<sub><b>StarWard · 星之遥望</b><br />AI Agent 基础设施与应用。</sub>
-</div>
+各包职责边界与单向依赖规则详见 [FluxOs 架构文档](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md)。
