@@ -1,6 +1,6 @@
 # 星之遥望 · StarWard
 
-专注于面向真实软件工程与安全评估场景的开源 AI Agent 执行基础设施与原生终端编码智能体。
+专注于面向真实软件工程场景的开源 AI Agent 执行基础设施与原生终端编码智能体。
 
 [FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI) · [FluxOs](https://github.com/StarWardAI/FluxOs) · [架构文档](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md) · [English](https://github.com/StarWardAI/StarWardAI/blob/main/README.md)
 
@@ -28,8 +28,8 @@ irm https://raw.githubusercontent.com/StarWardAI/FluxAgent-TUI/main/install.ps1 
 
 | 项目 | 许可证 | 说明 |
 | :--- | :--- | :--- |
-| **[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI)** | Apache-2.0 | 基于 FluxOs 内核构建的原生 TypeScript 终端编码与安全智能体。采用零 React/Ink 依赖的自研帧差分视口渲染引擎（冷启动 `< 50ms`），支持多语言 LSP 语义导航、OS 级内核沙盒、Git Worktree 并发子智能体编排、`RED CHAT` 隔离安全评估模式，以及完整的 JSON / NDJSON 无头流式协议。 |
-| **[FluxOs](https://github.com/StarWardAI/FluxOs)** | MIT | 由 10 个独立构建包组成的开源 Agent 执行内核，提供确定性工具契约、OS 沙盒隔离（macOS Seatbelt / Linux `bwrap`）、混合推理与前缀缓存连续性管理、追加式会话事件日志、生命周期 Hooks、MCP/Skills 扩展体系与隔离安全内核。 |
+| **[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI)** | Apache-2.0 | 基于 FluxOs 内核构建的原生 TypeScript 终端编码智能体。采用零 React/Ink 依赖的自研帧差分视口渲染引擎（冷启动 `< 50ms`），支持多语言 LSP 语义导航、OS 级内核沙盒、Git Worktree 并发子智能体编排，以及完整的 JSON / NDJSON 无头流式协议。 |
+| **[FluxOs](https://github.com/StarWardAI/FluxOs)** | MIT | 由 9 个独立构建包组成的开源 Agent 执行内核，提供确定性工具契约、OS 沙盒隔离（macOS Seatbelt / Linux `bwrap`）、混合推理与前缀缓存连续性管理、追加式会话事件日志、生命周期 Hooks 与 MCP/Skills 扩展体系。 |
 
 ---
 
@@ -42,13 +42,13 @@ irm https://raw.githubusercontent.com/StarWardAI/FluxAgent-TUI/main/install.ps1 
 
 ---
 
-## FluxOs 内核架构（10 个核心包）
+## FluxOs 内核架构（9 个核心包）
 
 | 层次 | 核心包 |
 | :--- | :--- |
 | 共享契约与平台底座 | `@fluxos/contracts` · `@fluxos/platform` |
 | 模型、工具与外部集成 | `@fluxos/models` · `@fluxos/tools` · `@fluxos/extensions` |
-| 智能体执行与安全内核 | `@fluxos/agent-runtime` · `@fluxos/geek` |
+| 智能体执行 | `@fluxos/agent-runtime` |
 | 会话持久化与配置管理 | `@fluxos/conversations` · `@fluxos/profiles` |
 | 跨宿主呈现协议 | `@fluxos/presentation` |
 

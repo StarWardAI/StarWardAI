@@ -1,6 +1,6 @@
 # StarWard · 星之遥望
 
-We build open-source AI agent execution infrastructure and terminal-native engineering agents for real-world software engineering and security workflows.
+We build open-source AI agent execution infrastructure and terminal-native coding agents for real-world software engineering workflows.
 
 [FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI) · [FluxOs](https://github.com/StarWardAI/FluxOs) · [Architecture](https://github.com/StarWardAI/FluxOs/blob/main/docs/architecture/packages.md) · [简体中文](https://github.com/StarWardAI/StarWardAI/blob/main/README.zh-CN.md)
 
@@ -28,8 +28,8 @@ Then run `fluxagent` in any project directory to launch the interactive TUI, or 
 
 | Project | License | Description |
 | :--- | :--- | :--- |
-| **[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI)** | Apache-2.0 | Native TypeScript terminal coding & security agent powered by FluxOs. Zero-React frame-diff viewport engine (`< 50ms` cold start), polyglot LSP navigation, OS-level sandboxing, Git worktree subagent orchestration, isolated `RED CHAT` security assessment mode, and headless JSON / NDJSON streaming CLI. |
-| **[FluxOs](https://github.com/StarWardAI/FluxOs)** | MIT | Modular 10-package agent execution kernel providing deterministic tool contracts, OS sandboxes (macOS Seatbelt / Linux `bwrap`), hybrid model reasoning & prompt-cache continuity, append-only conversation journals, lifecycle hooks, MCP/Skills extensions, and tactical security primitives. |
+| **[FluxAgent-TUI](https://github.com/StarWardAI/FluxAgent-TUI)** | Apache-2.0 | Native TypeScript terminal coding agent powered by FluxOs. Zero-React frame-diff viewport engine (`< 50ms` cold start), polyglot LSP navigation, OS-level sandboxing, Git worktree subagent orchestration, and headless JSON / NDJSON streaming CLI. |
+| **[FluxOs](https://github.com/StarWardAI/FluxOs)** | MIT | Modular 9-package agent execution kernel providing deterministic tool contracts, OS sandboxes (macOS Seatbelt / Linux `bwrap`), hybrid model reasoning & prompt-cache continuity, append-only conversation journals, lifecycle hooks, and MCP/Skills extensions. |
 
 ---
 
@@ -42,13 +42,13 @@ Then run `fluxagent` in any project directory to launch the interactive TUI, or 
 
 ---
 
-## FluxOs Kernel Architecture (10 Packages)
+## FluxOs Kernel Architecture (9 Packages)
 
 | Layer | Packages |
 | :--- | :--- |
 | Shared Foundations | `@fluxos/contracts` · `@fluxos/platform` |
 | Models, Tools & Integrations | `@fluxos/models` · `@fluxos/tools` · `@fluxos/extensions` |
-| Agent Execution & Security Kernel | `@fluxos/agent-runtime` · `@fluxos/geek` |
+| Agent Execution | `@fluxos/agent-runtime` |
 | State & Lifecycle | `@fluxos/conversations` · `@fluxos/profiles` |
 | Presentation | `@fluxos/presentation` |
 
